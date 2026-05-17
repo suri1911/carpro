@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhuruv Detailing Studio | Premium Automotive Detailing Chennai</title>
+    <meta name="description"
+        content="Chennai's most premium automotive detailing studio. Paint correction, ceramic coatings, PPF & luxury interior upgrades. Grand Opening April 20, 2026.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+        
+    <link rel="stylesheet" href="style.css">
+     <link rel="icon" type="image/x-icon" href="images/rect21.png">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="mainNav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo1.png" alt="Dhuruv Detailing Studio" class="nav-logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="shop.html">Services</a></li>
+                <li><a href="gallery.php">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <span class="mobile-close" onclick="toggleMenu()">✕</span>
+        <a href="index.html" onclick="toggleMenu()">Home</a>
+        <a href="about.html" onclick="toggleMenu()">About Us</a>
+        <a href="shop.html" onclick="toggleMenu()">Services</a>
+        <a href="gallery.php" onclick="toggleMenu()">Gallery</a>
+        <a href="contact.html" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero-fs" id="home">
+
+        <!-- Dark gradient base -->
+        <div class="hero-bg"></div>
+        <div class="hero-img-overlay"></div>
+
+        <!-- Spotlights -->
+        <div class="hero-spotlights">
+            <div class="spotlight spotlight-1"></div>
+            <div class="spotlight spotlight-2"></div>
+            <div class="spotlight spotlight-3"></div>
+            <div class="spotlight spotlight-4"></div>
+        </div>
+
+        <!-- Smoke -->
+        <div class="smoke-container">
+            <div class="smoke-layer smoke-1"></div>
+            <div class="smoke-layer smoke-2"></div>
+            <div class="smoke-layer smoke-3"></div>
+            <div class="smoke-layer smoke-4"></div>
+        </div>
+        <div class="ground-smoke"></div>
+
+        <!-- Lightning Bolts -->
+        <div class="lightning-container">
+            <div class="lightning-bolt bolt-1"></div>
+            <div class="lightning-bolt bolt-2"></div>
+            <div class="lightning-bolt bolt-3"></div>
+            <div class="lightning-flash"></div>
+            <div class="lightning-flash lightning-flash-2"></div>
+            <div class="lightning-flash lightning-flash-3"></div>
+        </div>
+
+        <!-- Ember Particles -->
+        <div class="particles-container" id="particles"></div>
+
+        <!-- Car floor glow -->
+        <div class="car-glow-floor"></div>
+
+        <!-- Dual Cars (Using the poster aesthetic) -->
+        <div class="car-container">
+            <img src="images/red_car.png" alt="Red Sports Car" class="car-red">
+            <img src="images/black_car.png" alt="Black Sports Car" class="car-black">
+        </div>
+
+        <!-- Floor reflection -->
+        <div class="hero-floor"></div>
+
+        <!-- Hero Content -->
+                <div class="hero-content">
+            <span class="hero-eyebrow">Chennai's Premier Detailing Studio</span>
+            <h1 class="hero-headline">
+                <span class="top">DHURUV DETAILING STUDIO</span>
+                <span class="mid">&</span>
+                <span class="bottom">CAR ACCESSORIES</span>
+            </h1>
+            <p class="hero-sub">Precision Engineered. Passion Driven. Perfection Delivered.</p>
+            <div class="hero-ctas">
+                <a href="shop.html" class="btn btn-primary">Explore Services</a>
+                <a href="gallery.php" class="btn btn-secondary">View Gallery</a>
+            </div>
+        </div>
+
+        <!-- Scroll indicator -->
+        <!-- <div class="scroll-indicator">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div> -->
+
+    </header>
+
+
+    <!-- STATS BAR -->
+      <div class="stats-bar">
+        <div class="stats-grid">
+            <div class="reveal reveal-delay-1">
+                <div class="stat-num">100<span style="color:#fff">+</span></div>
+                <div class="stat-sub">Cars Transformed</div>
+            </div>
+            <div class="reveal reveal-delay-2">
+                <div class="stat-num">02<span style="color:#fff">+</span></div>
+                <div class="stat-sub">Years in the Game</div>
+            </div>
+            <div class="reveal reveal-delay-3">
+                <div class="stat-num">10<span style="color:#fff">+</span></div>
+                <div class="stat-sub">Expert Technicians</div>
+            </div>
+            <div class="reveal reveal-delay-4">
+                <div class="stat-num">4.9<span style="color:#fff;font-size:80%;">★</span></div>
+                <div class="stat-sub">Client Rating</div>
+            </div>
+        </div>
+    </div>
+    <!-- ABOUT SPLIT SECTION -->
+    <section class="section" style="background: var(--clr-bg);">
+        <div class="split-section">
+            <div class="split-image-wrap reveal-left">
+                <img src="images/home2.png" alt="Detailing precision">
+                <div class="split-image-accent"></div>
+                <div class="split-image-accent-tl"></div>
+            </div>
+            <div class="content-box reveal-right">
+                <div class="section-label">The Studio</div>
+                <h2 class="section-title">Beyond Ordinary Detailing.</h2>
+                <p>We believe your vehicle is an extension of yourself. At Dhuruv Detailing Studio, we abandon the
+                    generic approach — offering a curated, premium experience designed exclusively for enthusiasts who
+                    demand perfection.</p>
+                <ul class="icon-list">
+                    <li>Aerospace-grade ceramic coatings</li>
+                    <li>Flawless multi-stage paint correction</li>
+                    <li>Full PPF (Paint Protection Film)</li>
+                    <li>Luxury interior transformation</li>
+                    <li>Complete detailing & steam cleaning</li>
+                </ul>
+                <a href="about.html" class="btn btn-ghost">Our Philosophy</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-section">
+        <div class="marquee-track" id="marqueeTrack">
+            <span>Premium Detailing</span><span class="dot">◆</span>
+            <span>Ceramic Coating</span><span class="dot">◆</span>
+            <span>Paint Protection Film</span><span class="dot">◆</span>
+            <span>Paint Correction</span><span class="dot">◆</span>
+            <span>Interior Detailing</span><span class="dot">◆</span>
+            <span>Tinting</span><span class="dot">◆</span>
+            <span>Premium Detailing</span><span class="dot">◆</span>
+            <span>Ceramic Coating</span><span class="dot">◆</span>
+            <span>Paint Protection Film</span><span class="dot">◆</span>
+            <span>Paint Correction</span><span class="dot">◆</span>
+            <span>Interior Detailing</span><span class="dot">◆</span>
+            <span>Tinting</span><span class="dot">◆</span>
+        </div>
+    </div>
+
+    <!-- SERVICES SECTION -->
+    <section class="section services-section">
+        <div class="container text-center">
+            <div class="section-label" style="justify-content:center;">What We Do</div>
+            <h2 class="section-title reveal">Our Signature Services</h2>
+            <p class="reveal" style="max-width:600px; margin: 0 auto 0;">Every service is delivered with obsessive
+                attention to detail and cutting-edge technology.</p>
+        </div>
+        <div class="services-grid" style="max-width:1400px; margin: 4rem auto 0; padding: 0 5%;">
+            <div class="service-card reveal reveal-delay-1">
+                <span class="service-number">01</span>
+                <span class="service-icon">💎</span>
+                <h3>Ceramic Coating</h3>
+                <p>Industry-leading nano-ceramic protection that bonds to your paintwork at the molecular level,
+                    offering 9H hardness and a mirror-like finish.</p>
+            </div>
+            <div class="service-card reveal reveal-delay-2">
+                <span class="service-number">02</span>
+                <span class="service-icon">🛡️</span>
+                <h3>Paint Protection Film</h3>
+                <p>Self-healing PPF that shields your vehicle from rock chips, scratches, and UV damage while
+                    maintaining factory-fresh aesthetics.</p>
+            </div>
+            <div class="service-card reveal reveal-delay-3">
+                <span class="service-number">03</span>
+                <span class="service-icon">✨</span>
+                <h3>Paint Correction</h3>
+                <p>Multi-stage compound and polish process eliminating swirl marks, holograms, and oxidation. We restore
+                    your paint to perfection.</p>
+            </div>
+            <div class="service-card reveal reveal-delay-1">
+                <span class="service-number">04</span>
+                <span class="service-icon">🚗</span>
+                <h3>Full Car Detailing</h3>
+                <p>A comprehensive deep-clean experience inside and out — steam cleaning, leather conditioning, and
+                    exterior polishing.</p>
+            </div>
+            <div class="service-card reveal reveal-delay-2">
+                <span class="service-number">05</span>
+                <span class="service-icon">🌑</span>
+                <h3>Window Tinting</h3>
+                <p>Premium infrared-rejection films for superior heat reduction, UV protection, and that sleek,
+                    aggressive look.</p>
+            </div>
+            <div class="service-card reveal reveal-delay-3">
+                <span class="service-number">06</span>
+                <span class="service-icon">🔧</span>
+                <h3>Interior Upgrades</h3>
+                <p>Bespoke interior transformation — custom upholstery, ambient lighting, and premium accessory fitment
+                    by certified specialists.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+   <section class="section testimonials-section">
+        <div class="container">
+            <div class="text-center">
+                <div class="section-label" style="justify-content:center;">Client Stories</div>
+                <h2 class="section-title reveal">What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal reveal-delay-1">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"If you’re looking for a reliable and professional car accessories shop in Chennai, I highly recommend Dhuruv Car Accessories. Great service, great quality, and a very customer-friendly approach.
+Keep up the fantastic work! 👏🚗"</p>
+                    <div class="testimonial-author">Pradheep B</div>
+                    <div class="testimonial-car">Hyundai</div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-2">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"I was referred by my friend to this car accessories shop, and the experience was excellent. Very professional work with affordable pricing. Based on our availability, he came all the way to my home and completed the work. The distance from his shop to my house is more than 40 km, but he didn’t mind the travel and did everything perfectly. Sun film, floor mats, and other car accessories were done with great care and best quality. Really satisfied with the service. Highly recommended for anyone looking for budget-friendly and quality car accessories."</p>
+                    <div class="testimonial-author">Rajesh Kumar</div>
+                    <div class="testimonial-car">Tata Altroz</div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The owner is awesome—he explained everything clearly and guided me on what would be best for my car. I really appreciate the DHURUV Car Accessories team for their excellent work.
+Highly recommended!"</p>
+                    <div class="testimonial-author">Anandha krishnan.B</div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Recently I installed 7D car mats for my car. Mr. Selva installed them perfectly with a friendly attitude and a smile. There was no compromise in the product quality. I am very satisfied with the service."</p>
+                    <div class="testimonial-author">mukesh velmurugan sonu</div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"One stop destination for all car accessories.Good quality.reasonable price.well trained staffs.worth for money.."</p>
+                    <div class="testimonial-author">Victor Jebaraj</div>
+                    <div class="testimonial-car">Hyundai</div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <div class="testimonial-quote">"</div>
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"If you care about sound stages and clean bass rather than just loud noise, this is the place. I got a 12-inch active subwoofer and component speakers installed here. What impressed me was their sound damping work—they explained how vibration-deadening sheets are just as important as the woofer itself. The bass is now tight and punchy without any rattling from the door panels. Truly a professional setup for anyone who takes their music seriously." Thank You Selva for ur commitment and quality delivery."</p>
+                    <div class="testimonial-author">Vivek J</div>
+                </div>     
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section">
+        <div class="cta-bg-glow"></div>
+        <div class="container" style="position:relative;z-index:2;">
+            <div class="section-label" style="justify-content:center;" class="reveal">Ready?</div>
+            <h2 class="bold-title reveal">PERFECT YOUR<br><span
+                    style="-webkit-text-stroke:2px var(--clr-accent);color:transparent;">RIDE</span></h2>
+            <p class="reveal" style="max-width:500px; margin: 2rem auto; font-size:1.1rem;">
+                Consult with our master technicians and build a custom package for your vehicle today.
+            </p>
+            <a href="contact.html" class="btn btn-primary reveal" style="font-size:1rem; padding:1.2rem 4rem;">Book
+                Consultation</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html">
+                      <div class="left-cont"><img src="images/logo1.png" alt="Dhuruv Detailing Studio" class="footer-logo-img"></div> 
+                    </a>
+                    <p>Chennai's most premium automotive detailing studio. Where perfection meets passion, every single
+                        time.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="shop.html">Services</a></li>
+                        <li><a href="gallery.php">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <div style="margin-bottom: 0.8rem;">
+                        <p
+                            style="font-size: 0.8rem; color: var(--clr-accent); margin-bottom: 0.2rem; text-transform: uppercase;">
+                            1. Dhuruv Detailing Studio</p>
+                        <p style="margin-bottom: 0;">No.31, Tharamani 100 ft Road, SRP Tools,<br>Thiruvamiyur, Chennai –
+                            600 041</p>
+                    </div>
+                    <div>
+                        <p
+                            style="font-size: 0.8rem; color: var(--clr-accent); margin-bottom: 0.2rem; text-transform: uppercase;">
+                            2. Dhuruv Car Accessories</p>
+                        <p style="margin-bottom: 0;">No.56A, Tharamani 100 ft Road,<br>Velachery Link Road, Chennai –
+                            600 113</p>
+                    </div>
+                    <p style="margin-top:0.8rem;"><a href="tel:9790806404" style="color:var(--clr-sub);">97908 06404</a>
+                        &nbsp;|&nbsp; <a href="tel:9445235706" style="color:var(--clr-sub);">94452 35706</a></p>
+                    <p style="margin-top:0.4rem;"><a href="mailto:dhuruvcaraccessories@gmail.com"
+                            style="color:var(--clr-sub);">dhuruvcaraccessories@gmail.com</a></p>
+                    <p style="margin-top:0.4rem;"><a href="https://dhuruvcaraccessories.in" target="_blank"
+                            style="color:var(--clr-accent);">dhuruvcaraccessories.in</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Dhuruv Detailing Studio. All rights reserved.</p>
+                <!-- <p>Arrive Ordinary. Depart Exceptional. ✨</p> -->
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ─── Navbar scroll ───
+        const nav = document.getElementById('mainNav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // ─── Mobile menu ───
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+
+        // ─── Scroll reveal ───
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.12, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => revealObserver.observe(el));
+
+        // ─── Countdown Timer ───
+        function updateCountdown() {
+            const target = new Date('April 20, 2026 09:00:00').getTime();
+            const now = new Date().getTime();
+            const diff = target - now;
+
+            if (diff <= 0) {
+                document.getElementById('cd-days').textContent = '00';
+                document.getElementById('cd-hours').textContent = '00';
+                document.getElementById('cd-mins').textContent = '00';
+                document.getElementById('cd-secs').textContent = '00';
+                return;
+            }
+
+            const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+            document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
+            document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
+            document.getElementById('cd-secs').textContent = String(s).padStart(2, '0');
+        }
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // ─── Generate ember particles ───
+        const particleContainer = document.getElementById('particles');
+        const colors = ['#FF4500', '#FF6B00', '#FF8C00', '#FFB347', '#FF3300'];
+        for (let i = 0; i < 40; i++) {
+            const p = document.createElement('div');
+            p.classList.add('particle');
+            const size = Math.random() * 4 + 1;
+            const leftPct = Math.random() * 100;
+            const dur = Math.random() * 8 + 4;
+            const delay = Math.random() * 10;
+            const px = (Math.random() - 0.5) * 200;
+            p.style.cssText = `
+                width: ${size}px; height: ${size}px;
+                left: ${leftPct}%;
+                bottom: ${Math.random() * 30}%;
+                background: ${colors[Math.floor(Math.random() * colors.length)]};
+                box-shadow: 0 0 ${size * 3}px currentColor;
+                --pdur: ${dur}s;
+                --pdelay: ${delay}s;
+                --px: ${px}px;
+            `;
+            particleContainer.appendChild(p);
+        }
+    </script>
+</body>
+
+</html>

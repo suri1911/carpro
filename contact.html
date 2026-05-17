@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | Dhuruv Detailing Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@400;700;900&family=Inter:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/rect21.png">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="mainNav">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo1.png" alt="Dhuruv Detailing Studio" class="nav-logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="shop.html">Services</a></li>
+                <li><a href="gallery.php">Gallery</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <span class="mobile-close" onclick="toggleMenu()">✕</span>
+        <a href="index.html" onclick="toggleMenu()">Home</a>
+        <a href="about.html" onclick="toggleMenu()">About Us</a>
+        <a href="shop.html" onclick="toggleMenu()">Services</a>
+        <a href="gallery.php" onclick="toggleMenu()">Gallery</a>
+        <a href="contact.html" onclick="toggleMenu()">Contact</a>
+    </div>
+
+    <!-- Page Header -->
+    <header class="page-header" style="height: 40vh;">
+        <div class="page-header-bg" style="background-image: url('images/contact_header.png');">
+        </div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="section-label">Connect With Us</div>
+            <h1 class="bold-title">SECURE YOUR<br><span
+                    style="-webkit-text-stroke:2px var(--clr-accent);color:transparent;">SPOT</span></h1>
+        </div>
+    </header>
+
+    <!-- Contact Grid Section -->
+    <section class="section">
+        <div class="container contact-grid">
+
+            <!-- Left Info panel -->
+            <div class="contact-info-box">
+                <h2 class="section-title">The Studio</h2>
+                <p>Reach out to discuss your vehicle's transformation.</p>
+
+                <div class="contact-item" style="margin-top: 3rem;">
+                    <h4>Visit Us</h4>
+                    <div style="margin-bottom: 1.5rem;">
+                        <h5
+                            style="color:var(--clr-accent); margin-bottom: 0.3rem; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">
+                            1. Dhuruv Detailing Studio</h5>
+                        <p style="margin-bottom: 0;">No.31, Tharamani 100 ft Road, SRP Tools,<br>Thiruvamiyur, Opp to
+                            Apollo Proton,<br>Chennai – 600 041</p>
+                    </div>
+                    <div>
+                        <h5
+                            style="color:var(--clr-accent); margin-bottom: 0.3rem; text-transform: uppercase; font-size: 0.85rem; letter-spacing: 1px;">
+                            2. Dhuruv Car Accessories</h5>
+                        <p style="margin-bottom: 0;">No.56A, Tharamani 100 ft Road,<br>Velachery Link Road,<br>Chennai –
+                            600 113</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <h4>Concierge Direct Line</h4>
+                    <p><a href="tel:9790806404" style="color:inherit;">97908 06404</a><br><a href="tel:9445235706"
+                            style="color:inherit;">94452 35706</a><br><span
+                            style="font-size:0.8rem;color:var(--clr-sub);">(Mon – Sun : 9:00 AM – 8:00 PM)</span></p>
+                </div>
+
+                <div class="contact-item">
+                    <h4>Email Us</h4>
+                    <p><a href="mailto:dhuruvcaraccessories@gmail.com"
+                            style="color:inherit;">dhuruvcaraccessories@gmail.com</a></p>
+                </div>
+
+                <div class="contact-item">
+                    <h4>Website</h4>
+                    <p><a href="https://dhuruvcaraccessories.in" target="_blank"
+                            style="color:var(--clr-accent);">dhuruvcaraccessories.in</a></p>
+                </div>
+
+                <div style="margin-top: 2rem; display:flex; gap:1rem; flex-wrap:wrap;">
+                    <a href="tel:9790806404" class="btn btn-primary">Call Now</a>
+                    <a href="mailto:dhuruvcaraccessories@gmail.com" class="btn btn-ghost">Email Us</a>
+                </div>
+            </div>
+
+            <!-- Right Custom Form panel -->
+            <div class="google-form-wrapper">
+                <h2 class="section-title" style="font-size: 2rem;">Service Inquiry Form</h2>
+                <p style="margin-bottom: 2rem;">Fill in your details below and our team will get back to you promptly.
+                </p>
+
+                <!-- Success message (hidden by default) -->
+                <div id="formSuccess"
+                    style="display:none; background:rgba(255,69,0,0.1); border:1px solid rgba(255,69,0,0.4); border-radius:4px; padding:1.5rem 2rem; margin-bottom:2rem; text-align:center;">
+                    <!-- <div style="font-size:2rem; margin-bottom:0.5rem;">✅</div> -->
+                    <div class="svc-icon-wrap" style="margin: 0 auto 1.5rem; width: 64px; height: 64px;">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--clr-accent)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2" />
+                            <line x1="12" y1="22" x2="12" y2="15.5" />
+                            <polyline points="22 8.5 12 15.5 2 8.5" />
+                        </svg>
+                    </div>
+                    <h4 style="color:var(--clr-accent); margin-bottom:0.4rem;">Inquiry Received!</h4>
+                    <p style="color:var(--clr-sub); font-size:0.9rem;">Thank you! Our team will contact you within 24
+                        hours.</p>
+                </div>
+
+                <form id="inquiryForm" action="send.php" method="POST" novalidate>
+                    <!-- Honeypot Field for Spam Protection -->
+                    <div style="display:none;">
+                        <label>Leave this empty: <input type="text" name="cf-bot" id="cf-bot"></label>
+                    </div>
+
+                    <div class="cform-row">
+                        <div class="cform-group">
+                            <label class="cform-label" for="cf-name">Full Name <span
+                                    style="color:var(--clr-accent);">*</span></label>
+                            <input class="cform-input" type="text" id="cf-name" name="cf-name"
+                                placeholder="e.g. Rajesh Kumar" required>
+                        </div>
+                        <div class="cform-group">
+                            <label class="cform-label" for="cf-phone">Phone Number <span
+                                    style="color:var(--clr-accent);">*</span></label>
+                            <input class="cform-input" type="tel" id="cf-phone" name="cf-phone"
+                                placeholder="e.g. 9790806404" required>
+                        </div>
+                    </div>
+
+                    <div class="cform-group">
+                        <label class="cform-label" for="cf-email">Email Address</label>
+                        <input class="cform-input" type="email" id="cf-email" name="cf-email"
+                            placeholder="e.g. yourname@email.com">
+                    </div>
+
+                    <div class="cform-group">
+                        <label class="cform-label" for="cf-car">Car Model &amp; Year</label>
+                        <input class="cform-input" type="text" id="cf-car" name="cf-car"
+                            placeholder="e.g. Hyundai Creta 2023">
+                    </div>
+
+                    <div class="cform-group">
+                        <label class="cform-label" for="cf-service">Service Required <span
+                                style="color:var(--clr-accent);">*</span></label>
+                        <select class="cform-input cform-select" id="cf-service" name="cf-service" required>
+                            <option value="" disabled selected>Select a service…</option>
+                            <optgroup label="Protection &amp; Coatings">
+                                <option>Ceramic Coating</option>
+                                <option>Graphene Coating</option>
+                                <option>Nano Ceramic</option>
+                                <option>Nano Ceramic Sunfilm</option>
+                                <option>Paint Protection Film (PPF)</option>
+                            </optgroup>
+                            <optgroup label="Detailing Services">
+                                <option>Car Detailing (Interior / Exterior)</option>
+                                <option>Exterior Polishing &amp; Waxing</option>
+                                <option>Engine Bay Cleaning</option>
+                                <option>Headlight Restoration</option>
+                                <option>Windshield &amp; Glass Polishing</option>
+                                <option>Salt Deposit Removal</option>
+                            </optgroup>
+                            <optgroup label="Accessories">
+                                <option>Infotainment &amp; Audio System</option>
+                                <option>Car Seat Covers &amp; Interior</option>
+                                <option>Car Illumination (LED / HID / Ambient)</option>
+                                <option>Security Systems &amp; Dashcams</option>
+                                <option>Performance &amp; Styling Enhancements</option>
+                                <option>Travel &amp; Utility Accessories</option>
+                            </optgroup>
+                            <option>Other / General Inquiry</option>
+                        </select>
+                    </div>
+
+                    <div class="cform-group">
+                        <label class="cform-label" for="cf-message">Additional Message</label>
+                        <textarea class="cform-input cform-textarea" id="cf-message" name="cf-message"
+                            placeholder="Any specific requirements, preferred appointment time, or questions…"
+                            rows="4"></textarea>
+                    </div>
+
+                    <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                        <button type="submit" class="btn btn-primary"
+                            style="flex: 1; font-size: 1rem; position: relative; display: flex; justify-content: center; align-items: center;"
+                            id="cf-submit">
+                            <span id="cf-submit-text">Send Email</span>
+                            <div class="form-spinner" id="cf-spinner" style="display: none;"></div>
+                        </button>
+                        <button type="button" class="btn"
+                            style="flex: 1; font-size: 1rem; background-color: #25D366; color: white; border: none; display: flex; align-items: center; justify-content: center; gap: 0.5rem; cursor: pointer; transition: background 0.3s;"
+                            id="cf-whatsapp" onmouseover="this.style.backgroundColor='#20b858'"
+                            onmouseout="this.style.backgroundColor='#25D366'">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                            </svg>
+                            WhatsApp Us
+                        </button>
+                    </div>
+
+                    <div id="formError"
+                        style="display:none; color: #ff4d4d; margin-top: 1rem; text-align: center; font-size: 0.9rem;">
+                    </div>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section style="padding-bottom: 7rem;">
+        <div class="container">
+            <div class="section-label" style="justify-content:center;">Location</div>
+            <h2 class="section-title" style="font-size: 2rem; margin-bottom: 3rem; text-align: center;">Get Directions
+            </h2>
+
+            <div class="maps-wrapper"
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; position: relative;">
+                <!-- Orange Dividing Line (Desktop Only) -->
+                <div class="map-divider"
+                    style="position: absolute; left: 50%; top: 10%; bottom: 10%; width: 2px; background: var(--clr-accent); transform: translateX(-50%); z-index: 5;">
+                </div>
+
+                <!-- Map 1 -->
+                <div class="map-container-wrap">
+                    <h4
+                        style="text-align: center; margin-bottom: 1.5rem; color: var(--clr-accent); letter-spacing: 2px; text-transform: uppercase;">
+                        Dhuruv Detailing Studio</h4>
+                    <div style="border: 1px solid var(--clr-border); filter: invert(100%) hue-rotate(180deg) brightness(85%) contrast(120%); opacity: 0.85; transition: opacity 0.4s ease;"
+                        onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.85">
+                        <iframe width="100%" height="400" frameborder="0" scrolling="no" marginheight="0"
+                            marginwidth="0"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.870078475902!2d80.2489538457621!3d12.980160564041771!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525de4bd84efbf%3A0x1373e34cedae20!2sDhuruv%20Detailing%20Studio!5e0!3m2!1sen!2sin!4v1776595599365!5m2!1sen!2sin">
+                        </iframe>
+                    </div>
+                </div>
+
+                <!-- Map 2 -->
+                <div class="map-container-wrap">
+                    <h4
+                        style="text-align: center; margin-bottom: 1.5rem; color: var(--clr-accent); letter-spacing: 2px; text-transform: uppercase;">
+                        Dhuruv Car Accessories</h4>
+                    <div style="border: 1px solid var(--clr-border); filter: invert(100%) hue-rotate(180deg) brightness(85%) contrast(120%); opacity: 0.85; transition: opacity 0.4s ease;"
+                        onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.85">
+                        <iframe width="100%" height="400" frameborder="0" scrolling="no" marginheight="0"
+                            marginwidth="0"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.8495636232105!2d80.2365311!3d12.9814721!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525d04d4d883e5%3A0x4d48991264ee0c64!2sDHURUV%20CAR%20ACCESSORIES!5e0!3m2!1sen!2sin!4v1776595404045!5m2!1sen!2sin">
+                        </iframe>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html">
+                        <div class="left-cont"><img src="images/logo1.png" alt="Dhuruv Detailing Studio" class="footer-logo-img"></div>
+                    </a>
+                    <p>Chennai's most premium automotive detailing studio. Where perfection meets passion, every single
+                        time.</p>
+                </div>
+                <div class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="shop.html">Services</a></li>
+                        <li><a href="gallery.php">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <div style="margin-bottom: 0.8rem;">
+                        <p
+                            style="font-size: 0.8rem; color: var(--clr-accent); margin-bottom: 0.2rem; text-transform: uppercase;">
+                            1. Dhuruv Detailing Studio</p>
+                        <p style="margin-bottom: 0;">No.31, Tharamani 100 ft Road, SRP Tools,<br>Thiruvamiyur, Chennai –
+                            600 041</p>
+                    </div>
+                    <div>
+                        <p
+                            style="font-size: 0.8rem; color: var(--clr-accent); margin-bottom: 0.2rem; text-transform: uppercase;">
+                            2. Dhuruv Car Accessories</p>
+                        <p style="margin-bottom: 0;">No.56A, Tharamani 100 ft Road,<br>Velachery Link Road, Chennai –
+                            600 113</p>
+                    </div>
+                    <p style="margin-top:0.8rem;"><a href="tel:9790806404" style="color:var(--clr-sub);">97908 06404</a>
+                        &nbsp;|&nbsp; <a href="tel:9445235706" style="color:var(--clr-sub);">94452 35706</a></p>
+                    <p style="margin-top:0.4rem;"><a href="mailto:dhuruvcaraccessories@gmail.com"
+                            style="color:var(--clr-sub);">dhuruvcaraccessories@gmail.com</a></p>
+                    <p style="margin-top:0.4rem;"><a href="https://dhuruvcaraccessories.in" target="_blank"
+                            style="color:var(--clr-accent);">dhuruvcaraccessories.in</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Dhuruv Detailing Studio. All rights reserved.</p>
+                <!-- <p>Arrive Ordinary. Depart Exceptional. ✨</p> -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Icon -->
+    <!-- <a href="https://wa.me/919790806404?text=Hello%20Dhuruv%20Detailing%20Studio!%20I%20would%20like%20to%20know%20more%20about%20your%20services." class="wa-float" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a> -->
+
+    <script>
+        // ─── Navbar scroll ───
+        const nav = document.getElementById('mainNav');
+        window.addEventListener('scroll', () => {
+            nav.classList.toggle('scrolled', window.scrollY > 60);
+        });
+
+        // ——— Mobile menu ———
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+
+        // ─── Contact Form → PHP AJAX Submission ───
+        document.getElementById('inquiryForm').addEventListener('submit', async function (e) {
+            e.preventDefault(); // Stop default redirect
+
+            const form = e.target;
+            const errorDiv = document.getElementById('formError');
+            errorDiv.style.display = 'none';
+            errorDiv.textContent = '';
+
+            // Basic frontend validation
+            const name = document.getElementById('cf-name').value.trim();
+            const phone = document.getElementById('cf-phone').value.trim();
+            const service = document.getElementById('cf-service').value;
+            const email = document.getElementById('cf-email').value.trim();
+
+            if (!name || !phone || !service) {
+                errorDiv.textContent = 'Please fill in your Name, Phone Number, and Service Required.';
+                errorDiv.style.display = 'block';
+                return;
+            }
+
+            if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                errorDiv.textContent = 'Please enter a valid Email Address.';
+                errorDiv.style.display = 'block';
+                return;
+            }
+
+            const btn = document.getElementById('cf-submit');
+            const btnText = document.getElementById('cf-submit-text');
+            const spinner = document.getElementById('cf-spinner');
+
+            btnText.style.display = 'none';
+            spinner.style.display = 'block';
+            btn.disabled = true;
+
+            const formData = new FormData(form);
+
+            try {
+                const response = await fetch('send.php', {
+                    method: 'POST',
+                    body: formData,
+                    headers: {
+                        'Accept': 'application/json'
+                    }
+                });
+
+                let result;
+                try {
+                    result = await response.json();
+                } catch (jsonErr) {
+                    throw new Error('Server returned an invalid response. Please try again.');
+                }
+
+                if (response.ok && result.status === 'success') {
+                    // Show success state smoothly
+                    form.style.display = 'none';
+                    document.getElementById('formSuccess').style.display = 'block';
+                } else {
+                    errorDiv.textContent = result.message || 'There was a problem submitting your form.';
+                    errorDiv.style.display = 'block';
+                    btnText.style.display = 'block';
+                    spinner.style.display = 'none';
+                    btn.disabled = false;
+                }
+            } catch (error) {
+                errorDiv.textContent = error.message || 'Network error. Please try again or use WhatsApp.';
+                errorDiv.style.display = 'block';
+                btnText.style.display = 'block';
+                spinner.style.display = 'none';
+                btn.disabled = false;
+            }
+        });
+
+        // ─── Contact Form → WhatsApp Redirection ───
+        document.getElementById('cf-whatsapp').addEventListener('click', function () {
+            const name = document.getElementById('cf-name').value.trim() || '[Not Provided]';
+            const phone = document.getElementById('cf-phone').value.trim() || '[Not Provided]';
+            const car = document.getElementById('cf-car').value.trim() || '[Not Provided]';
+            const service = document.getElementById('cf-service').value || '[Not Provided]';
+            const message = document.getElementById('cf-message').value.trim() || '[No Message]';
+
+            // Check if user at least filled something basic, or just send anyway
+            if (name === '[Not Provided]' && phone === '[Not Provided]' && service === '[Not Provided]') {
+                alert('Please fill in your details first before sending via WhatsApp.');
+                return;
+            }
+
+            // Construct the WhatsApp message text
+            let waText = `Hello Dhuruv Detailing Studio, I have a new service inquiry:%0A%0A`;
+            waText += `Name: ${name}%0A`;
+            waText += `Phone: ${phone}%0A`;
+            waText += `Car Details: ${car}%0A`;
+            waText += `Service: ${service}%0A`;
+            waText += `Message: ${message}`;
+
+            // Replace with the actual studio WhatsApp number (use international format without +)
+            const waNumber = '+919790806404';
+            const waUrl = `https://wa.me/${waNumber}?text=${waText}`;
+
+            // Redirect to WhatsApp
+            window.open(waUrl, '_blank');
+        });
+    </script>
+</body>
+
+</html>
